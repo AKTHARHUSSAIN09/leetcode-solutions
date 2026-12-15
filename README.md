@@ -1,2 +1,8 @@
-# leetcode-solutions
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+LeetCode Solutions 🚀
+This repository contains my solutions to LeetCode problems as I learn and practice Programming , Data Structures and Algorithms (DSA).
+Goals:
+- Strengthen problem-solving skills.
+- Practice coding consistently.
+- Improve algorithmic thinking.
+- Prepare for technical interviews.
+📈 Learning, practicing, and improving every day!
