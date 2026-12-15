@@ -6,3 +6,15 @@ Goals:
 - Improve algorithmic thinking.
 - Prepare for technical interviews.
 📈 Learning, practicing, and improving every day!
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0001-two-sum) |
+<!---LeetCode Topics End-->
