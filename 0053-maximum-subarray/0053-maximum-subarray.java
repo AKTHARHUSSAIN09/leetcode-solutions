@@ -9,7 +9,7 @@ class Solution {
         return ms;*/
         int max = Integer.MIN_VALUE;
         int sum = 0;
-        int ansStart = 0, ansEnd = 0;
+        int ansStart = -1, ansEnd = -1;
         int start = 0;
 
         for (int i = 0; i < nums.length; i++) {
