@@ -18,6 +18,7 @@ Goals:
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0283-move-zeroes) |
+| [0733-flood-fill](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0733-flood-fill) |
 ## Hash Table
 |  |
 | ------- |
@@ -55,4 +56,16 @@ Goals:
 |  |
 | ------- |
 | [0190-reverse-bits](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0190-reverse-bits) |
+## Depth-First Search
+|  |
+| ------- |
+| [0733-flood-fill](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0733-flood-fill) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0733-flood-fill](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0733-flood-fill) |
+## Matrix
+|  |
+| ------- |
+| [0733-flood-fill](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0733-flood-fill) |
 <!---LeetCode Topics End-->
