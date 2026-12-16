@@ -41,4 +41,12 @@ Goals:
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0075-sort-colors) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0190-reverse-bits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0190-reverse-bits](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0190-reverse-bits) |
 <!---LeetCode Topics End-->
