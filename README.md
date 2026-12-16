@@ -15,6 +15,7 @@ Goals:
 | [0001-two-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0001-two-sum) |
 | [0075-sort-colors](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0283-move-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
@@ -27,6 +28,7 @@ Goals:
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0283-move-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0283-move-zeroes) |
 ## Sorting
 |  |
 | ------- |
