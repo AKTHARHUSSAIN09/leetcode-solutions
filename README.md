@@ -21,12 +21,14 @@ Goals:
 | [0217-contains-duplicate](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0733-flood-fill](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0733-flood-fill) |
+| [1748-sum-of-unique-elements](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0217-contains-duplicate](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [1748-sum-of-unique-elements](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -73,4 +75,8 @@ Goals:
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0733-flood-fill](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0733-flood-fill) |
+## Counting
+|  |
+| ------- |
+| [1748-sum-of-unique-elements](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 <!---LeetCode Topics End-->
