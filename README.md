@@ -13,6 +13,7 @@ Goals:
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0001-two-sum) |
+| [0031-next-permutation](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0075-sort-colors) |
@@ -34,6 +35,7 @@ Goals:
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0283-move-zeroes) |
 ## Sorting
