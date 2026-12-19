@@ -86,5 +86,6 @@ Goals:
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0039-combination-sum) |
+| [0077-combinations](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
