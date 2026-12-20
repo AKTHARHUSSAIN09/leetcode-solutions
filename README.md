@@ -26,6 +26,7 @@ Goals:
 | [0283-move-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0733-flood-fill](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0733-flood-fill) |
 | [1748-sum-of-unique-elements](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -45,6 +46,7 @@ Goals:
 | [0031-next-permutation](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0283-move-zeroes) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
 | ------- |
@@ -100,4 +102,8 @@ Goals:
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0048-rotate-image) |
+## String
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
