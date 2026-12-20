@@ -21,7 +21,6 @@ class Solution {
                 break;
             }
         }
-
         reverse(nums,startpoint+1,n-1);
     }
     public void swap(int nums[],int i,int j){
