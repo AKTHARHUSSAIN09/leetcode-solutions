@@ -20,6 +20,7 @@ Goals:
 | [0075-sort-colors](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0733-flood-fill](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0733-flood-fill) |
@@ -29,6 +30,7 @@ Goals:
 | ------- |
 | [0001-two-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
+| [0128-longest-consecutive-sequence](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [1748-sum-of-unique-elements](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 ## Dynamic Programming
@@ -88,4 +90,8 @@ Goals:
 | [0039-combination-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0077-combinations](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0078-subsets) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
