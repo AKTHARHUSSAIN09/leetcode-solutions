@@ -133,4 +133,5 @@ Goals:
 | [0175-combine-two-tables](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0176-second-highest-salary) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0181-employees-earning-more-than-their-managers) |
+| [0570-managers-with-at-least-5-direct-reports](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0570-managers-with-at-least-5-direct-reports) |
 <!---LeetCode Topics End-->
