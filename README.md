@@ -117,8 +117,14 @@ Goals:
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0700-search-in-a-binary-search-tree](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0700-search-in-a-binary-search-tree](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
