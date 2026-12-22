@@ -73,6 +73,7 @@ Goals:
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0733-flood-fill](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0733-flood-fill) |
 ## Breadth-First Search
 |  |
@@ -110,5 +111,14 @@ Goals:
 ## Stack
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
