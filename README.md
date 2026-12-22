@@ -127,4 +127,8 @@ Goals:
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
