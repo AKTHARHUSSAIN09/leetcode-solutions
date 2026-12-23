@@ -31,6 +31,7 @@ Goals:
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0073-set-matrix-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0217-contains-duplicate) |
@@ -106,6 +107,7 @@ Goals:
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Stack
@@ -136,4 +138,8 @@ Goals:
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0570-managers-with-at-least-5-direct-reports) |
 | [0595-big-countries](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0595-big-countries) |
 | [1757-recyclable-and-low-fat-products](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1757-recyclable-and-low-fat-products) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
