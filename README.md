@@ -17,6 +17,7 @@ Goals:
 | [0039-combination-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0048-rotate-image](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0053-maximum-subarray) |
+| [0064-minimum-path-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0078-subsets) |
@@ -40,6 +41,7 @@ Goals:
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0053-maximum-subarray) |
+| [0064-minimum-path-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Two Pointers
 |  |
@@ -84,6 +86,7 @@ Goals:
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0048-rotate-image) |
+| [0064-minimum-path-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0733-flood-fill](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0733-flood-fill) |
 ## Counting
