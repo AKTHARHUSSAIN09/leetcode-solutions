@@ -107,12 +107,14 @@ Goals:
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0048-rotate-image) |
+| [3894-traffic-signal-color](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3894-traffic-signal-color](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -145,4 +147,8 @@ Goals:
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
