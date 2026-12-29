@@ -28,6 +28,7 @@ Goals:
 | [0283-move-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0733-flood-fill](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0733-flood-fill) |
 | [1748-sum-of-unique-elements](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
@@ -108,6 +109,7 @@ Goals:
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0048-rotate-image) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [3894-traffic-signal-color](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
