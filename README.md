@@ -27,6 +27,7 @@ Goals:
 | [0217-contains-duplicate](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0733-flood-fill](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0733-flood-fill) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1748-sum-of-unique-elements](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
