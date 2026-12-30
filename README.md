@@ -26,6 +26,7 @@ Goals:
 | [0128-longest-consecutive-sequence](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0283-move-zeroes) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0733-flood-fill](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0733-flood-fill) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1748-sum-of-unique-elements](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
@@ -39,6 +40,7 @@ Goals:
 | [0073-set-matrix-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1748-sum-of-unique-elements](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 ## Dynamic Programming
 |  |
