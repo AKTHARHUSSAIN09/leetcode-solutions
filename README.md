@@ -24,6 +24,7 @@ Goals:
 | [0078-subsets](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0198-house-robber](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -51,6 +52,7 @@ Goals:
 | [0064-minimum-path-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0198-house-robber](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0198-house-robber) |
 ## Two Pointers
 |  |
 | ------- |
