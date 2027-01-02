@@ -52,6 +52,7 @@ Goals:
 | [0064-minimum-path-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0131-palindrome-partitioning](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0198-house-robber) |
 ## Two Pointers
 |  |
@@ -109,6 +110,7 @@ Goals:
 | [0039-combination-sum](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0077-combinations](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0078-subsets) |
+| [0131-palindrome-partitioning](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 ## Union-Find
 |  |
 | ------- |
@@ -124,6 +126,7 @@ Goals:
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0131-palindrome-partitioning](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/0131-palindrome-partitioning) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3894-traffic-signal-color](https://github.com/AKTHARHUSSAIN09/leetcode-solutions/tree/master/3894-traffic-signal-color) |
